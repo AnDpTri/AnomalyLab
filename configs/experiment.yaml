@@ -1,0 +1,66 @@
+# Cấu hình thực nghiệm chung.
+# Đường dẫn tương đối tính từ PROJECT_ROOT (thư mục dự án trên máy hoặc trên Drive).
+
+paths:
+  data_root: data            # chứa mvtec_ad/, visa/, ksdd2/
+  splits: splits             # manifest chia dữ liệu (nhỏ, đưa vào git)
+  scores: scores             # điểm thô .npz từ GPU
+  checkpoints: checkpoints
+  results: results
+
+image_size: 256
+
+# Tách ảnh bình thường của tập train thành phần huấn luyện (fit) và kho hiệu chỉnh (calib)
+# TRƯỚC khi huấn luyện. Ảnh test không bao giờ dùng để hiệu chỉnh.
+split:
+  seed: 0
+  calib_ratio: 0.3     # tỉ lệ ảnh bình thường đưa vào kho hiệu chỉnh
+  min_calib: 20        # tối thiểu ảnh hiệu chỉnh mỗi loại
+  min_fit: 40          # tối thiểu ảnh huấn luyện mỗi loại
+
+thresholds:
+  alphas: [0.05, 0.01]         # FPR mục tiêu; 0.01 chỉ xét khi đủ ảnh
+  calib_sizes: [10, 20, 30, 50, 75, 100, all]
+  repeats: 50                  # số lần lấy mẫu lại từ kho hiệu chỉnh
+  methods:
+    quantile: {}
+    mean_ksigma: {}            # k = z_{1-alpha}
+    kde: {}
+    evt: {tail_fraction: 0.2, min_exceedances: 10}
+    conformal: {}
+    tolerance: {confidence: 0.9}
+    normal_prediction: {}               # k(n) = t_{n-1,1-α}·sqrt(1+1/n): hiệu chỉnh cỡ mẫu không cần học
+    normal_tolerance: {confidence: 0.9} # đối chiếu tham số của dung sai Wilks
+
+datasets:
+  mvtec_ad:
+    layout: mvtec
+    categories: [bottle, cable, capsule, carpet, grid, hazelnut, leather, metal_nut,
+                 pill, screw, tile, toothbrush, transistor, wood, zipper]
+  visa:
+    layout: visa         # bản gốc VisA_20220922.tar, chia theo split_csv/1cls.csv
+    categories: [candle, capsules, cashew, chewinggum, fryum, macaroni1, macaroni2,
+                 pcb1, pcb2, pcb3, pcb4, pipe_fryum]
+  ksdd2:
+    layout: ksdd2
+    categories: [ksdd2]
+  mvtec_ad2:
+    layout: mvtec2       # validation/good có sẵn = kho hiệu chỉnh
+    categories: [can, fabric, fruit_jelly, rice, sheet_metal, vial, wallplugs, walnuts]
+
+models:
+  patchcore:
+    backbone: wide_resnet50_2
+    layers: [layer2, layer3]
+    coreset_sampling_ratio: 0.1
+    num_neighbors: 9
+    max_fit_images: 700    # chỉ ảnh hưởng KolektorSDD2 (~1460 ảnh fit; bộ nhớ patch vượt GPU T4)
+  efficient_ad:
+    model_size: small
+    imagenet_dir: /content/data/imagenette   # notebook tải imagenette về đây
+    max_steps: 10000       # bài báo dùng 70000; giảm do giới hạn GPU, ghi rõ trong báo cáo
+  fastflow:
+    backbone: resnet18
+    flow_steps: 8
+    batch_size: 32
+    max_epochs: 50         # cố định, không early stopping theo test

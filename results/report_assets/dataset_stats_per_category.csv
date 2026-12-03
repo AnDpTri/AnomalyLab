@@ -1,0 +1,37 @@
+dataset,category,fit,calib,test_normal,test_anomalous
+MVTec AD,bottle,146,63,20,63
+MVTec AD,cable,156,68,58,92
+MVTec AD,capsule,153,66,23,109
+MVTec AD,carpet,196,84,28,89
+MVTec AD,grid,184,80,21,57
+MVTec AD,hazelnut,273,118,40,70
+MVTec AD,leather,171,74,32,92
+MVTec AD,metal_nut,154,66,22,93
+MVTec AD,pill,186,81,26,141
+MVTec AD,screw,224,96,41,119
+MVTec AD,tile,161,69,33,84
+MVTec AD,toothbrush,40,20,12,30
+MVTec AD,transistor,149,64,60,40
+MVTec AD,wood,172,75,19,60
+MVTec AD,zipper,168,72,32,119
+VisA,candle,630,270,100,100
+VisA,capsules,379,163,60,100
+VisA,cashew,315,135,50,100
+VisA,chewinggum,317,136,50,100
+VisA,fryum,315,135,50,100
+VisA,macaroni1,630,270,100,100
+VisA,macaroni2,630,270,100,100
+VisA,pcb1,632,272,100,100
+VisA,pcb2,630,271,100,100
+VisA,pcb3,633,272,101,100
+VisA,pcb4,632,272,101,100
+VisA,pipe_fryum,315,135,50,100
+KolektorSDD2,ksdd2,1459,626,894,110
+MVTec AD 2,can,412,46,72,90
+MVTec AD 2,fabric,387,43,66,90
+MVTec AD 2,fruit_jelly,263,37,20,60
+MVTec AD 2,rice,313,35,42,90
+MVTec AD 2,sheet_metal,137,19,24,90
+MVTec AD 2,vial,291,41,35,105
+MVTec AD 2,wallplugs,293,33,60,90
+MVTec AD 2,walnuts,432,48,60,90

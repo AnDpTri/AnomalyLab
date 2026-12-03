@@ -1,0 +1,1914 @@
+{
+ "dataset": "mvtec_ad2",
+ "layout": "mvtec2",
+ "category": "sheet_metal",
+ "seed": 0,
+ "calib_ratio": 0.3,
+ "counts": {
+  "fit": 137,
+  "calib": 19,
+  "test_normal": 24,
+  "test_anomalous": 90
+ },
+ "digest": {
+  "fit": "3605fa683058",
+  "calib": "87ecb3190d0d",
+  "test": "2a70f353831c"
+ },
+ "fit": [
+  {
+   "path": "sheet_metal/train/good/000_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/001_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/002_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/003_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/004_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/005_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/006_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/007_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/008_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/009_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/010_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/011_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/012_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/013_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/014_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/015_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/016_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/017_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/018_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/019_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/020_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/021_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/022_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/023_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/024_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/025_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/026_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/027_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/028_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/029_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/030_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/031_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/032_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/033_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/034_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/035_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/036_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/037_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/038_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/039_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/040_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/041_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/042_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/043_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/044_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/045_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/046_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/047_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/048_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/049_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/050_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/051_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/052_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/053_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/054_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/055_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/056_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/057_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/058_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/059_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/060_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/061_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/062_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/063_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/064_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/065_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/066_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/067_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/068_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/069_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/070_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/071_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/072_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/073_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/074_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/075_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/076_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/077_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/078_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/079_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/080_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/081_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/082_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/083_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/084_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/085_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/086_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/087_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/088_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/089_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/090_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/091_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/092_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/093_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/094_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/095_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/096_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/097_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/098_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/099_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/100_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/101_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/102_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/103_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/104_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/105_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/106_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/107_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/108_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/109_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/110_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/111_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/112_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/113_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/114_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/115_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/116_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/117_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/118_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/119_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/120_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/121_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/122_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/123_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/124_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/125_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/126_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/127_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/128_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/129_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/130_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/131_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/132_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/133_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/134_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/135_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/train/good/136_regular.png",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  }
+ ],
+ "calib": [
+  {
+   "path": "sheet_metal/validation/good/000_regular.png",
+   "split": "val",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/validation/good/001_regular.png",
+   "split": "val",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/validation/good/002_regular.png",
+   "split": "val",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/validation/good/003_regular.png",
+   "split": "val",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/validation/good/004_regular.png",
+   "split": "val",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/validation/good/005_regular.png",
+   "split": "val",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/validation/good/006_regular.png",
+   "split": "val",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/validation/good/007_regular.png",
+   "split": "val",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/validation/good/008_regular.png",
+   "split": "val",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/validation/good/009_regular.png",
+   "split": "val",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/validation/good/010_regular.png",
+   "split": "val",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/validation/good/011_regular.png",
+   "split": "val",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/validation/good/012_regular.png",
+   "split": "val",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/validation/good/013_regular.png",
+   "split": "val",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/validation/good/014_regular.png",
+   "split": "val",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/validation/good/015_regular.png",
+   "split": "val",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/validation/good/016_regular.png",
+   "split": "val",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/validation/good/017_regular.png",
+   "split": "val",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/validation/good/018_regular.png",
+   "split": "val",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  }
+ ],
+ "test": [
+  {
+   "path": "sheet_metal/test_public/bad/000_overexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/000_overexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/000_regular.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/000_regular_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/000_shift_1.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/000_shift_1_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/000_shift_2.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/000_shift_2_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/000_shift_3.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/000_shift_3_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/000_underexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/000_underexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/001_overexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/001_overexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/001_regular.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/001_regular_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/001_shift_1.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/001_shift_1_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/001_shift_2.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/001_shift_2_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/001_shift_3.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/001_shift_3_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/001_underexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/001_underexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/002_overexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/002_overexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/002_regular.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/002_regular_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/002_shift_1.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/002_shift_1_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/002_shift_2.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/002_shift_2_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/002_shift_3.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/002_shift_3_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/002_underexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/002_underexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/003_overexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/003_overexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/003_regular.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/003_regular_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/003_shift_1.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/003_shift_1_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/003_shift_2.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/003_shift_2_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/003_shift_3.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/003_shift_3_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/003_underexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/003_underexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/004_overexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/004_overexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/004_regular.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/004_regular_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/004_shift_1.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/004_shift_1_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/004_shift_2.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/004_shift_2_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/004_shift_3.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/004_shift_3_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/004_underexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/004_underexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/005_overexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/005_overexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/005_regular.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/005_regular_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/005_shift_1.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/005_shift_1_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/005_shift_2.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/005_shift_2_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/005_shift_3.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/005_shift_3_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/005_underexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/005_underexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/006_overexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/006_overexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/006_regular.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/006_regular_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/006_shift_1.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/006_shift_1_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/006_shift_2.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/006_shift_2_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/006_shift_3.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/006_shift_3_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/006_underexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/006_underexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/007_overexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/007_overexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/007_regular.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/007_regular_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/007_shift_1.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/007_shift_1_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/007_shift_2.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/007_shift_2_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/007_shift_3.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/007_shift_3_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/007_underexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/007_underexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/008_overexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/008_overexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/008_regular.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/008_regular_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/008_shift_1.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/008_shift_1_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/008_shift_2.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/008_shift_2_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/008_shift_3.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/008_shift_3_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/008_underexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/008_underexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/009_overexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/009_overexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/009_regular.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/009_regular_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/009_shift_1.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/009_shift_1_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/009_shift_2.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/009_shift_2_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/009_shift_3.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/009_shift_3_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/009_underexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/009_underexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/010_overexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/010_overexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/010_regular.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/010_regular_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/010_shift_1.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/010_shift_1_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/010_shift_2.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/010_shift_2_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/010_shift_3.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/010_shift_3_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/010_underexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/010_underexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/011_overexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/011_overexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/011_regular.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/011_regular_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/011_shift_1.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/011_shift_1_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/011_shift_2.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/011_shift_2_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/011_shift_3.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/011_shift_3_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/011_underexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/011_underexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/012_overexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/012_overexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/012_regular.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/012_regular_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/012_shift_1.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/012_shift_1_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/012_shift_2.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/012_shift_2_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/012_shift_3.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/012_shift_3_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/012_underexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/012_underexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/013_overexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/013_overexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/013_regular.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/013_regular_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/013_shift_1.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/013_shift_1_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/013_shift_2.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/013_shift_2_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/013_shift_3.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/013_shift_3_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/013_underexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/013_underexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/014_overexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/014_overexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/014_regular.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/014_regular_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/014_shift_1.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/014_shift_1_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/014_shift_2.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/014_shift_2_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/014_shift_3.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/014_shift_3_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/bad/014_underexposed.png",
+   "split": "test",
+   "label": 1,
+   "defect": "bad",
+   "mask": "sheet_metal/test_public/ground_truth/bad/014_underexposed_mask.png"
+  },
+  {
+   "path": "sheet_metal/test_public/good/000_overexposed.png",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/test_public/good/000_regular.png",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/test_public/good/000_shift_1.png",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/test_public/good/000_shift_2.png",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/test_public/good/000_shift_3.png",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/test_public/good/000_underexposed.png",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/test_public/good/001_overexposed.png",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/test_public/good/001_regular.png",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/test_public/good/001_shift_1.png",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/test_public/good/001_shift_2.png",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/test_public/good/001_shift_3.png",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/test_public/good/001_underexposed.png",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/test_public/good/002_overexposed.png",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/test_public/good/002_regular.png",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/test_public/good/002_shift_1.png",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/test_public/good/002_shift_2.png",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/test_public/good/002_shift_3.png",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/test_public/good/002_underexposed.png",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/test_public/good/003_overexposed.png",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/test_public/good/003_regular.png",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/test_public/good/003_shift_1.png",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/test_public/good/003_shift_2.png",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/test_public/good/003_shift_3.png",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "sheet_metal/test_public/good/003_underexposed.png",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  }
+ ]
+}

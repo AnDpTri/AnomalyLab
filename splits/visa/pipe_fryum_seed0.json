@@ -1,0 +1,4224 @@
+{
+ "dataset": "visa",
+ "layout": "visa",
+ "category": "pipe_fryum",
+ "seed": 0,
+ "calib_ratio": 0.3,
+ "counts": {
+  "fit": 315,
+  "calib": 135,
+  "test_normal": 50,
+  "test_anomalous": 100
+ },
+ "digest": {
+  "fit": "259de4fae4de",
+  "calib": "f2a06a84d461",
+  "test": "05da45724d1f"
+ },
+ "fit": [
+  {
+   "path": "pipe_fryum/Data/Images/Normal/001.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/003.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/004.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/007.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/008.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/009.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/010.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/011.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/014.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/015.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/016.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/017.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/019.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/020.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/024.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/025.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/026.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/027.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/028.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/029.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/030.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/032.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/033.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/034.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/037.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/038.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/039.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/041.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/044.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/046.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/047.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/049.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/052.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/053.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/054.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/055.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/056.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/058.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/061.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/062.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/063.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/064.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/065.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/066.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/067.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/069.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/070.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/071.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/072.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/073.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/074.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/075.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/077.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/078.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/079.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/081.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/083.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/085.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/086.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/088.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/090.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/095.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/096.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/101.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/102.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/105.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/106.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/107.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/108.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/111.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/112.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/113.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/114.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/115.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/116.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/117.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/118.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/119.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/121.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/123.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/124.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/125.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/126.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/127.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/128.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/129.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/132.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/133.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/134.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/135.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/137.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/139.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/141.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/142.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/144.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/145.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/147.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/149.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/152.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/153.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/154.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/155.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/157.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/158.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/160.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/163.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/164.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/165.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/167.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/169.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/171.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/172.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/173.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/174.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/175.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/176.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/178.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/179.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/180.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/184.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/185.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/186.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/187.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/188.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/189.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/190.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/191.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/192.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/193.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/194.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/195.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/196.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/198.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/199.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/200.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/201.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/202.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/203.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/204.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/205.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/206.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/207.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/208.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/209.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/210.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/211.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/214.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/215.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/218.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/219.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/224.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/226.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/229.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/231.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/233.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/234.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/235.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/236.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/237.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/243.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/247.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/249.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/250.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/251.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/252.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/254.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/255.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/258.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/259.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/261.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/262.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/263.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/265.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/267.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/268.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/269.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/271.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/275.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/277.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/278.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/279.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/280.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/281.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/282.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/283.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/285.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/287.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/288.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/289.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/290.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/292.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/293.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/295.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/296.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/297.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/299.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/300.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/301.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/302.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/303.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/304.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/305.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/306.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/308.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/310.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/313.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/314.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/315.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/316.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/318.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/321.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/322.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/323.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/326.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/329.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/330.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/332.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/333.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/335.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/336.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/338.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/339.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/340.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/343.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/345.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/346.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/348.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/349.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/350.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/353.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/354.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/355.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/359.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/360.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/363.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/364.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/365.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/370.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/373.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/374.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/375.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/380.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/386.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/387.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/388.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/390.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/391.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/393.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/394.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/395.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/396.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/397.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/399.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/404.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/407.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/408.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/409.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/410.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/411.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/413.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/415.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/417.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/419.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/420.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/421.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/422.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/423.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/424.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/425.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/426.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/428.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/429.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/430.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/431.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/433.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/434.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/437.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/438.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/441.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/442.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/443.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/445.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/447.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/448.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/449.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/450.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/452.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/454.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/455.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/457.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/458.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/462.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/464.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/465.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/469.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/470.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/471.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/472.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/475.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/476.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/478.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/479.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/480.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/481.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/485.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/488.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/489.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/490.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/491.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/493.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/494.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/495.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/496.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/497.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/499.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  }
+ ],
+ "calib": [
+  {
+   "path": "pipe_fryum/Data/Images/Normal/000.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/002.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/005.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/018.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/021.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/022.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/031.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/035.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/036.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/040.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/042.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/043.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/045.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/048.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/051.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/057.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/059.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/060.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/068.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/076.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/080.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/082.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/091.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/092.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/094.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/097.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/099.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/100.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/103.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/109.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/110.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/120.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/122.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/131.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/136.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/138.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/140.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/146.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/150.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/151.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/156.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/159.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/161.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/162.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/168.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/170.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/177.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/182.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/183.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/197.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/212.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/216.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/217.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/220.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/221.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/222.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/223.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/225.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/227.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/230.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/232.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/238.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/240.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/241.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/242.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/246.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/248.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/253.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/256.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/257.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/264.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/266.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/270.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/273.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/274.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/286.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/291.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/294.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/298.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/311.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/312.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/317.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/319.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/320.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/325.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/327.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/328.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/331.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/334.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/341.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/347.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/351.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/356.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/357.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/358.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/361.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/362.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/366.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/368.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/371.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/372.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/376.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/378.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/379.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/381.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/382.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/383.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/385.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/401.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/403.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/406.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/412.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/414.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/416.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/418.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/427.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/432.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/436.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/439.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/440.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/444.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/451.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/453.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/456.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/459.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/463.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/466.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/468.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/473.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/474.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/477.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/483.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/486.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/492.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/498.JPG",
+   "split": "train",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  }
+ ],
+ "test": [
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/000.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/000.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/001.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/001.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/002.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/002.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/003.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/003.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/004.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/004.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/005.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/005.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/006.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/006.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/007.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/007.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/008.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/008.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/009.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/009.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/010.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/010.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/011.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/011.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/012.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/012.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/013.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/013.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/014.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/014.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/015.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/015.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/016.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/016.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/017.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/017.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/018.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/018.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/019.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/019.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/020.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/020.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/021.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/021.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/022.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/022.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/023.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/023.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/024.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/024.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/025.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/025.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/026.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/026.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/027.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/027.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/028.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/028.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/029.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/029.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/030.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/030.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/031.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/031.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/032.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/032.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/033.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/033.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/034.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/034.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/035.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/035.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/036.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/036.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/037.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/037.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/038.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/038.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/039.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/039.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/040.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/040.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/041.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/041.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/042.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/042.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/043.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/043.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/044.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/044.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/045.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/045.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/046.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/046.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/047.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/047.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/048.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/048.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/049.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/049.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/050.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/050.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/051.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/051.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/052.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/052.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/053.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/053.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/054.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/054.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/055.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/055.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/056.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/056.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/057.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/057.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/058.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/058.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/059.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/059.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/060.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/060.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/061.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/061.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/062.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/062.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/063.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/063.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/064.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/064.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/065.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/065.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/066.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/066.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/067.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/067.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/068.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/068.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/069.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/069.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/070.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/070.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/071.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/071.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/072.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/072.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/073.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/073.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/074.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/074.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/075.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/075.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/076.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/076.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/077.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/077.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/078.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/078.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/079.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/079.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/080.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/080.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/081.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/081.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/082.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/082.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/083.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/083.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/084.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/084.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/085.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/085.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/086.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/086.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/087.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/087.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/088.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/088.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/089.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/089.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/090.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/090.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/091.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/091.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/092.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/092.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/093.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/093.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/094.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/094.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/095.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/095.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/096.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/096.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/097.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/097.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/098.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/098.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Anomaly/099.JPG",
+   "split": "test",
+   "label": 1,
+   "defect": "anomaly",
+   "mask": "pipe_fryum/Data/Masks/Anomaly/099.png"
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/006.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/012.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/013.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/023.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/050.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/084.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/087.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/089.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/093.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/098.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/104.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/130.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/143.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/148.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/166.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/181.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/213.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/228.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/239.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/244.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/245.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/260.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/272.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/276.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/284.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/307.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/309.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/324.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/337.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/342.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/344.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/352.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/367.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/369.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/377.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/384.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/389.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/392.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/398.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/400.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/402.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/405.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/435.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/446.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/460.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/461.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/467.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/482.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/484.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  },
+  {
+   "path": "pipe_fryum/Data/Images/Normal/487.JPG",
+   "split": "test",
+   "label": 0,
+   "defect": "good",
+   "mask": null
+  }
+ ]
+}
